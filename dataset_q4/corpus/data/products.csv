@@ -1,0 +1,82 @@
+sku,name,category,status,discontinued_on,launched_on
+KIT-001,Chef's Knife,Kitchen,active,,2024-01-01
+KIT-002,Saucepan,Kitchen,active,,2024-01-01
+KIT-003,Cutting Board,Kitchen,active,,2024-01-01
+KIT-004,Mixing Bowl Set,Kitchen,active,,2024-01-01
+KIT-005,Kettle,Kitchen,active,,2024-01-01
+KIT-006,Frying Pan,Kitchen,active,,2024-01-01
+KIT-007,Utensil Set,Kitchen,active,,2024-01-01
+KIT-008,Spice Rack,Kitchen,active,,2024-01-01
+KIT-009,Colander,Kitchen,active,,2024-01-01
+KIT-010,Baking Tray,Kitchen,active,,2024-01-01
+KIT-011,Cookware Set,Kitchen,discontinued,2025-06-30,2024-01-01
+KIT-012,Food Container Set,Kitchen,active,,2024-01-01
+KIT-013,Dutch Oven,Kitchen,active,,2024-01-01
+OUT-001,Patio Chair,Outdoor,active,,2024-01-01
+OUT-002,Garden Hose,Outdoor,active,,2024-01-01
+OUT-003,Planter,Outdoor,active,,2024-01-01
+OUT-004,Parasol,Outdoor,active,,2024-01-01
+OUT-005,Lounger,Outdoor,active,,2024-01-01
+OUT-006,Fire Pit,Outdoor,active,,2024-01-01
+OUT-007,Outdoor Rug,Outdoor,discontinued,2025-05-31,2024-01-01
+OUT-008,Hammock,Outdoor,active,,2024-01-01
+OUT-009,Bistro Table,Outdoor,active,,2024-01-01
+OUT-010,Solar Lantern,Outdoor,active,,2024-01-01
+OUT-011,Garden Bench,Outdoor,active,,2024-01-01
+OUT-012,Cushion Set,Outdoor,active,,2024-01-01
+OUT-013,BBQ Cover,Outdoor,active,,2024-01-01
+BED-001,Duvet Cover,Bedding,active,,2024-01-01
+BED-002,Pillow,Bedding,active,,2024-01-01
+BED-003,Sheet Set,Bedding,active,,2024-01-01
+BED-004,Comforter,Bedding,active,,2024-01-01
+BED-005,Mattress Topper,Bedding,active,,2024-01-01
+BED-006,Throw Blanket,Bedding,active,,2024-01-01
+BED-007,Quilt,Bedding,active,,2024-01-01
+BED-008,Pillowcase Pair,Bedding,active,,2024-01-01
+BED-009,Bed Skirt,Bedding,active,,2024-01-01
+BED-010,Weighted Blanket,Bedding,active,,2024-01-01
+BED-011,Bedspread,Bedding,active,,2024-01-01
+BED-012,Fitted Sheet,Bedding,discontinued,2025-07-31,2024-01-01
+BED-013,Duvet Insert,Bedding,active,,2024-01-01
+LGT-001,Floor Lamp,Lighting,active,,2024-01-01
+LGT-002,Table Lamp,Lighting,active,,2024-01-01
+LGT-003,Pendant Light,Lighting,active,,2024-01-01
+LGT-004,Halogen Desk Lamp,Lighting,discontinued,2025-03-31,2024-01-01
+LGT-005,Wall Sconce,Lighting,active,,2024-01-01
+LGT-006,Desk Lamp,Lighting,active,,2024-01-01
+LGT-007,Ceiling Light,Lighting,active,,2024-01-01
+LGT-008,String Lights,Lighting,active,,2024-01-01
+LGT-009,Night Light,Lighting,active,,2024-01-01
+LGT-010,Chandelier,Lighting,active,,2024-01-01
+LGT-011,Reading Light,Lighting,active,,2024-01-01
+LGT-012,Smart Bulb Pack,Lighting,active,,2024-01-01
+LGT-013,Lantern,Lighting,active,,2024-01-01
+STO-001,Shelf Unit,Storage,active,,2024-01-01
+STO-002,Storage Bin,Storage,active,,2024-01-01
+STO-003,Drawer Organizer,Storage,active,,2024-01-01
+STO-004,Shoe Rack,Storage,active,,2024-01-01
+STO-005,Wardrobe,Storage,active,,2024-01-01
+STO-006,Basket Set,Storage,active,,2024-01-01
+STO-007,Under-bed Box,Storage,active,,2024-01-01
+STO-008,Coat Rack,Storage,active,,2024-01-01
+STO-009,Pantry Organizer,Storage,discontinued,2025-08-31,2024-01-01
+STO-010,Bookcase,Storage,active,,2024-01-01
+STO-011,Cube Storage,Storage,active,,2024-01-01
+STO-012,Garment Bag,Storage,active,,2024-01-01
+STO-013,Toy Chest,Storage,active,,2024-01-01
+BTH-001,Towel Set,Bath,active,,2024-01-01
+BTH-002,Bath Mat,Bath,active,,2024-01-01
+BTH-003,Shower Curtain,Bath,active,,2024-01-01
+BTH-004,Bathrobe,Bath,active,,2024-01-01
+BTH-005,Soap Dispenser,Bath,active,,2024-01-01
+BTH-006,Toilet Brush Set,Bath,active,,2024-01-01
+BTH-007,Bath Caddy,Bath,active,,2024-01-01
+BTH-008,Towel Rail,Bath,active,,2024-01-01
+BTH-009,Mirror Cabinet,Bath,active,,2024-01-01
+BTH-010,Laundry Hamper,Bath,active,,2024-01-01
+BTH-011,Hand Towel Pair,Bath,active,,2024-01-01
+BTH-012,Shower Caddy,Bath,active,,2024-01-01
+BTH-013,Bath Sheet,Bath,discontinued,2025-04-30,2024-01-01
+BND-001,Kitchen Starter Bundle,Bundle,active,,2025-10-01
+BND-002,Guest Room Bundle,Bundle,active,,2025-10-01
+BND-003,Patio Evening Bundle,Bundle,active,,2025-10-01

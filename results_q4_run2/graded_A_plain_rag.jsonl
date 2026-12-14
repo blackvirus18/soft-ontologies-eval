@@ -1,0 +1,32 @@
+{"id": "G01", "split": "gradual_drift", "template": "mrr_month_end", "type": "number", "false_abstain": true, "correct": false, "evidence_recall": 0.16666666666666666, "outcome": "refused", "cited": true}
+{"id": "G02", "split": "gradual_drift", "template": "mrr_month_end", "type": "number", "false_abstain": true, "correct": false, "evidence_recall": 0.0, "outcome": "refused", "cited": false}
+{"id": "G03", "split": "gradual_drift", "template": "mrr_month_end", "type": "number", "false_abstain": true, "correct": false, "evidence_recall": 0.16666666666666666, "outcome": "refused", "cited": true}
+{"id": "G04", "split": "gradual_drift", "template": "paying_subs_month_end", "type": "number", "false_abstain": false, "correct": false, "evidence_recall": 0.16666666666666666, "outcome": "confident_wrong", "cited": true}
+{"id": "G05", "split": "gradual_drift", "template": "paying_subs_month_end", "type": "number", "false_abstain": true, "correct": false, "evidence_recall": 0.16666666666666666, "outcome": "refused", "cited": true}
+{"id": "G06", "split": "gradual_drift", "template": "paying_subs_month_end", "type": "number", "false_abstain": false, "correct": false, "evidence_recall": 0.3333333333333333, "outcome": "confident_wrong", "cited": true}
+{"id": "G07", "split": "gradual_drift", "template": "mrr_by_plan_dec", "type": "number", "false_abstain": false, "correct": true, "evidence_recall": 0.3333333333333333, "outcome": "correct", "cited": true}
+{"id": "G08", "split": "gradual_drift", "template": "mrr_by_plan_dec", "type": "number", "false_abstain": false, "correct": true, "evidence_recall": 0.5, "outcome": "correct", "cited": true}
+{"id": "G09", "split": "gradual_drift", "template": "mrr_by_plan_dec", "type": "number", "false_abstain": false, "correct": true, "evidence_recall": 0.3333333333333333, "outcome": "correct", "cited": true}
+{"id": "G10", "split": "gradual_drift", "template": "mrr_by_plan_dec", "type": "number", "false_abstain": false, "correct": true, "evidence_recall": 0.3333333333333333, "outcome": "correct", "cited": true}
+{"id": "G11", "split": "gradual_drift", "template": "trials_month_end", "type": "number", "false_abstain": false, "correct": true, "evidence_recall": 1.0, "outcome": "correct", "cited": true}
+{"id": "G12", "split": "gradual_drift", "template": "trials_month_end", "type": "number", "false_abstain": false, "correct": true, "evidence_recall": 1.0, "outcome": "correct", "cited": true}
+{"id": "G13", "split": "gradual_drift", "template": "paused_dec", "type": "number", "false_abstain": false, "correct": true, "evidence_recall": 1.0, "outcome": "correct", "cited": true}
+{"id": "G14", "split": "gradual_drift", "template": "team_seats_dec", "type": "number", "false_abstain": false, "correct": true, "evidence_recall": 1.0, "outcome": "correct", "cited": true}
+{"id": "G15", "split": "gradual_drift", "template": "annual_subs_dec", "type": "number", "false_abstain": false, "correct": true, "evidence_recall": 1.0, "outcome": "correct", "cited": true}
+{"id": "G16", "split": "gradual_drift", "template": "billed_month", "type": "number", "false_abstain": false, "correct": false, "evidence_recall": 0.0, "outcome": "confident_wrong", "cited": true}
+{"id": "G17", "split": "gradual_drift", "template": "billed_month", "type": "number", "false_abstain": true, "correct": false, "evidence_recall": 0.0, "outcome": "refused", "cited": false}
+{"id": "G18", "split": "gradual_drift", "template": "billed_month", "type": "number", "false_abstain": true, "correct": false, "evidence_recall": 0.0, "outcome": "refused", "cited": false}
+{"id": "G19", "split": "gradual_drift", "template": "promo_discount_dec", "type": "number", "false_abstain": false, "correct": true, "evidence_recall": 0.6666666666666666, "outcome": "correct", "cited": true}
+{"id": "G20", "split": "gradual_drift", "template": "arpu_dec", "type": "number", "false_abstain": true, "correct": false, "evidence_recall": 0.16666666666666666, "outcome": "refused", "cited": true}
+{"id": "G21", "split": "gradual_drift", "template": "top_plan_dec", "type": "entity", "false_abstain": false, "correct": false, "evidence_recall": 0.16666666666666666, "outcome": "confident_wrong", "cited": true}
+{"id": "G22", "split": "gradual_drift", "template": "cancellations_q4", "type": "number", "false_abstain": false, "correct": true, "evidence_recall": 1.0, "outcome": "correct", "cited": true}
+{"id": "G23", "split": "gradual_drift", "template": "team_customers", "type": "set", "false_abstain": false, "f1": 1.0, "correct": true, "evidence_recall": 0.3333333333333333, "outcome": "correct", "cited": true}
+{"id": "G24", "split": "gradual_drift", "template": "mrr_apac_dec", "type": "number", "false_abstain": false, "correct": false, "evidence_recall": 0.25, "outcome": "confident_wrong", "cited": true}
+{"id": "G25", "split": "gradual_drift", "template": "subs_started_q4", "type": "number", "false_abstain": false, "correct": false, "evidence_recall": 1.0, "outcome": "confident_wrong", "cited": true}
+{"id": "G26", "split": "gradual_drift", "template": "premium_customers_dec", "type": "number", "false_abstain": false, "correct": true, "evidence_recall": 0.5, "outcome": "correct", "cited": true}
+{"id": "G27", "split": "gradual_drift", "template": "regional_basic_dec", "type": "number", "false_abstain": false, "correct": true, "evidence_recall": 1.0, "outcome": "correct", "cited": true}
+{"id": "G28", "split": "gradual_drift", "template": "mrr_change_nov_dec", "type": "number", "false_abstain": true, "correct": false, "evidence_recall": 0.0, "outcome": "refused", "cited": false}
+{"id": "G29", "split": "gradual_drift", "template": "explanation", "type": "text", "false_abstain": false, "fact_recall": 0.5, "correct": false, "evidence_recall": 1.0, "outcome": "incomplete", "cited": true}
+{"id": "G30", "split": "gradual_drift", "template": "explanation", "type": "text", "false_abstain": false, "fact_recall": 1.0, "correct": true, "evidence_recall": 1.0, "outcome": "correct", "cited": true}
+{"id": "G31", "split": "gradual_drift", "template": "explanation", "type": "text", "false_abstain": false, "fact_recall": 0.5, "correct": false, "evidence_recall": 1.0, "outcome": "incomplete", "cited": true}
+{"id": "G32", "split": "gradual_drift", "template": "explanation", "type": "text", "false_abstain": false, "fact_recall": 1.0, "correct": true, "evidence_recall": 1.0, "outcome": "correct", "cited": true}

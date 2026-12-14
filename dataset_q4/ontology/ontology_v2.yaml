@@ -1,0 +1,95 @@
+# Kestrel Home Goods: enterprise ontology, version 2
+# Updated once, on 2025-10-01, for the Q4 launches (marketplace, bundles, Kestrel Care). Not maintained since.
+version: 2
+frozen_on: 2025-10-01
+
+classes:
+  Customer:     {key: customer_id, attributes: [name, tier, segment, region, channel]}
+  Product:      {key: sku, attributes: [name, category, status, discontinued_on]}
+  PriceList:    {key: [price_list_id, sku], attributes: [list_price, valid_from, valid_to]}
+  SupplierCost: {key: [sku, valid_from], attributes: [unit_cost]}
+  Promotion:    {key: promo_id, attributes: [name, scope_type, scope, discount_pct, start, end, owner_team]}
+  Order:        {key: order_id, attributes: [booked_on, channel, sales_rep]}
+  OrderLine:    {key: [order_id, line_no], attributes: [qty, list_price, promo_discount_pct, negotiated_discount_pct, unit_price]}
+  DiscountApproval: {key: approval_id, attributes: [approved_discount_pct, approver_role, approved_on]}
+  Shipment:     {key: shipment_id, attributes: [qty, shipped_on]}
+  Invoice:      {key: invoice_id, attributes: [invoice_date]}
+  InvoiceLine:  {key: [invoice_id, line_no], attributes: [qty_invoiced, unit_price, amount]}
+  GoodsReceipt: {key: receipt_id, attributes: [qty, received_on]}
+  InventoryPosition: {key: [snapshot_date, sku], attributes: [on_hand, backordered_qty]}
+  BundleComponent: {key: [bundle_sku, component_sku], attributes: [qty]}
+  MarketplaceFee: {key: [invoice_id, line_no], attributes: [fee_pct, fee_amount]}
+  Subscription: {key: subscription_id, attributes: [plan, price, start_date, end_date, status], note: "price is the monthly price"}
+  SubscriptionCharge: {key: charge_id, attributes: [charge_date, amount]}
+
+hierarchy:
+  DiscontinuedProduct: {is_a: Product, condition: "status = discontinued"}
+  EnterpriseCustomer:  {is_a: Customer, condition: "tier = Enterprise"}
+
+enums:
+  Customer.tier: [Enterprise, Mid-market, SMB, ""]
+  Customer.channel: [direct, distributor, marketplace]
+  Order.channel: [direct, distributor, marketplace]
+  Product.category: [Kitchen, Outdoor, Bedding, Lighting, Storage, Bath, Bundle]
+  Subscription.plan: [Care Basic, Care Plus, Care Premium]
+  Subscription.status: [active, cancelled]
+
+relations:            # name: domain -> range (cardinality)
+  placedBy:     {domain: Order, range: Customer, cardinality: "exactly 1"}
+  hasLine:      {domain: Order, range: OrderLine, cardinality: "1..*"}
+  forProduct:   {domain: OrderLine, range: Product, cardinality: "exactly 1"}
+  appliesPromotion: {domain: OrderLine, range: Promotion, cardinality: "0..1"}
+  pricedBy:     {domain: Product, range: PriceList, cardinality: "1..* over time"}
+  costedBy:     {domain: Product, range: SupplierCost, cardinality: "1..* over time"}
+  approves:     {domain: DiscountApproval, range: OrderLine, cardinality: "exactly 1"}
+  fulfils:      {domain: Shipment, range: OrderLine, cardinality: "exactly 1"}
+  bills:        {domain: InvoiceLine, range: OrderLine, cardinality: "exactly 1"}
+  partOf:       {domain: InvoiceLine, range: Invoice, cardinality: "exactly 1"}
+  replenishes:  {domain: GoodsReceipt, range: Product, cardinality: "exactly 1"}
+  positionOf:   {domain: InventoryPosition, range: Product, cardinality: "exactly 1"}
+  subscribedBy: {domain: Subscription, range: Customer, cardinality: "exactly 1"}
+  chargedFor:   {domain: SubscriptionCharge, range: Subscription, cardinality: "exactly 1"}
+
+metrics:
+  MRR: "sum of Subscription.price over subscriptions with status = active on the date"
+  active_subscribers: "count of subscriptions with status = active on the date"
+
+order_states:         # one Order, three dated states; functions count at different states
+  booked:   "Order.booked_on (Sales)"
+  shipped:  "date of the last Shipment once every OrderLine is fully shipped (Operations)"
+  invoiced: "Invoice.invoice_date (Finance)"
+
+constraints:
+  - id: C1
+    rule: "OrderLine.negotiated_discount_pct <= band(Customer.tier) unless a DiscountApproval exists for that line"
+    bands: {Enterprise: 20, Mid-market: 12, SMB: 5}
+    note: "Promotion discounts are exempt from the band."
+  - id: C2
+    rule: "InventoryPosition.on_hand >= 0"
+  - id: C3
+    rule: "sum(InvoiceLine.qty_invoiced) <= sum(Shipment.qty) for each OrderLine"
+  - id: C4
+    rule: "OrderLine.unit_price = list_price * (1 - promo_discount_pct/100) * (1 - negotiated_discount_pct/100)"
+  - id: C5
+    rule: "Order.placedBy exactly one Customer with a known tier"
+
+bindings:             # class -> table in corpus/data
+  Customer: customers.csv
+  Product: products.csv
+  PriceList: price_lists.csv
+  SupplierCost: supplier_costs.csv
+  Promotion: promotions.csv
+  Order: orders.csv
+  OrderLine: order_lines.csv
+  DiscountApproval: discount_approvals.csv
+  Shipment: shipments.csv
+  Invoice: invoices.csv
+  InvoiceLine: invoice_lines.csv
+  GoodsReceipt: goods_receipts.csv
+  InventoryPosition: inventory_snapshots.csv
+  BundleComponent: bundle_components.csv
+  MarketplaceFee: marketplace_fees.csv
+  Subscription: subscriptions.csv
+  SubscriptionCharge: subscription_charges.csv
+
+closed_columns: [Subscription]   # the ETL loads only the attributes listed for these classes

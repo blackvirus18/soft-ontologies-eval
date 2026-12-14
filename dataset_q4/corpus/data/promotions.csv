@@ -1,0 +1,10 @@
+promo_id,name,scope_type,scope,discount_pct,start,end,owner_team
+PRM-01,Spring Refresh,category,Bath,10,2025-03-01,2025-03-31,Marketing
+PRM-02,Summer Clearance,category,Outdoor,25,2025-07-15,2025-08-31,Marketing
+PRM-03,Autumn Home Event,category,Bedding,15,2025-10-01,2025-10-31,Marketing
+PRM-04,Clearance: LGT-004,sku,LGT-004,30,2025-04-01,2025-12-31,Merchandising
+PRM-05,Clearance: BTH-013,sku,BTH-013,30,2025-05-01,2025-12-31,Merchandising
+PRM-06,Clearance: OUT-007,sku,OUT-007,30,2025-06-01,2025-12-31,Merchandising
+PRM-07,Clearance: KIT-011,sku,KIT-011,30,2025-07-01,2025-12-31,Merchandising
+PRM-08,Clearance: BED-012,sku,BED-012,30,2025-08-01,2025-12-31,Merchandising
+PRM-09,Clearance: STO-009,sku,STO-009,30,2025-09-01,2025-12-31,Merchandising

@@ -1,0 +1,195 @@
+{"id": "Q001", "question": "What was invoiced revenue for Lighting products in February 2025?"}
+{"id": "Q002", "question": "What was invoiced revenue for Lighting products in September 2025?"}
+{"id": "Q003", "question": "What was invoiced revenue for Bath products in May 2025?"}
+{"id": "Q004", "question": "What was invoiced revenue for Lighting products in March 2025?"}
+{"id": "Q005", "question": "What was invoiced revenue for Bath products in September 2025?"}
+{"id": "Q006", "question": "What was invoiced revenue for Lighting products in June 2025?"}
+{"id": "Q007", "question": "What was invoiced revenue for Storage products in February 2025?"}
+{"id": "Q008", "question": "What was invoiced revenue for Outdoor products in April 2025?"}
+{"id": "Q009", "question": "What was invoiced revenue for Outdoor products in March 2025?"}
+{"id": "Q010", "question": "What was invoiced revenue for Bath products in April 2025?"}
+{"id": "Q011", "question": "What was invoiced revenue for Lighting products in April 2025?"}
+{"id": "Q012", "question": "What was invoiced revenue for Storage products in May 2025?"}
+{"id": "Q013", "question": "What was invoiced revenue for Storage products in April 2025?"}
+{"id": "Q014", "question": "What was invoiced revenue for Bath products in January 2025?"}
+{"id": "Q015", "question": "What was invoiced revenue for Kitchen products in July 2025?"}
+{"id": "Q016", "question": "What was invoiced revenue for Bath products in July 2025?"}
+{"id": "Q017", "question": "What was invoiced revenue for Bedding products in February 2025?"}
+{"id": "Q018", "question": "What was invoiced revenue for Outdoor products in January 2025?"}
+{"id": "Q019", "question": "What was invoiced revenue for Kitchen products in June 2025?"}
+{"id": "Q020", "question": "What was invoiced revenue for Lighting products in August 2025?"}
+{"id": "Q021", "question": "How many orders were booked in January 2025?"}
+{"id": "Q022", "question": "How many orders were booked in July 2025?"}
+{"id": "Q023", "question": "How many orders were booked in April 2025?"}
+{"id": "Q024", "question": "How many orders were booked in June 2025?"}
+{"id": "Q025", "question": "How many orders were booked in May 2025?"}
+{"id": "Q026", "question": "How many orders were completely shipped (their last shipment) in March 2025?"}
+{"id": "Q027", "question": "How many orders were completely shipped (their last shipment) in January 2025?"}
+{"id": "Q028", "question": "How many orders were completely shipped (their last shipment) in July 2025?"}
+{"id": "Q029", "question": "How many orders were completely shipped (their last shipment) in May 2025?"}
+{"id": "Q030", "question": "How many orders were completely shipped (their last shipment) in August 2025?"}
+{"id": "Q031", "question": "How many orders received their first invoice in January 2025?"}
+{"id": "Q032", "question": "How many orders received their first invoice in September 2025?"}
+{"id": "Q033", "question": "How many orders received their first invoice in February 2025?"}
+{"id": "Q034", "question": "How many orders received their first invoice in July 2025?"}
+{"id": "Q035", "question": "How many orders received their first invoice in May 2025?"}
+{"id": "Q036", "question": "How many orders did we have in January 2025?"}
+{"id": "Q037", "question": "How many orders did we have in August 2025?"}
+{"id": "Q038", "question": "How many orders did we have in March 2025?"}
+{"id": "Q039", "question": "Which customers bought discontinued products below list price in Q2 2025 (April to June)?"}
+{"id": "Q040", "question": "Which customers bought discontinued products below list price in Q3 2025 (July to September)?"}
+{"id": "Q041", "question": "Which customers ordered the Fitted Sheet (BED-012) after it was discontinued, up to the end of September 2025?"}
+{"id": "Q042", "question": "Which customers ordered the Bath Sheet (BTH-013) after it was discontinued, up to the end of September 2025?"}
+{"id": "Q043", "question": "Which customers ordered the Cookware Set (KIT-011) after it was discontinued, up to the end of September 2025?"}
+{"id": "Q044", "question": "Which customers ordered the Halogen Desk Lamp (LGT-004) after it was discontinued, up to the end of September 2025?"}
+{"id": "Q045", "question": "Which customers ordered the Outdoor Rug (OUT-007) after it was discontinued, up to the end of September 2025?"}
+{"id": "Q046", "question": "Which customers ordered the Pantry Organizer (STO-009) after it was discontinued, up to the end of September 2025?"}
+{"id": "Q047", "question": "Which orders in Q1 2025 (January to March) had a negotiated discount above the customer's tier limit with no approval on record?"}
+{"id": "Q048", "question": "Which orders in Q2 2025 (April to June) had a negotiated discount above the customer's tier limit with no approval on record?"}
+{"id": "Q049", "question": "Which orders in Q3 2025 (July to September) had a negotiated discount above the customer's tier limit with no approval on record?"}
+{"id": "Q050", "question": "Between January and September 2025, which Enterprise orders broke the negotiated discount limit without an approval?"}
+{"id": "Q051", "question": "Between January and September 2025, which Mid-market orders broke the negotiated discount limit without an approval?"}
+{"id": "Q052", "question": "Between January and September 2025, which SMB orders broke the negotiated discount limit without an approval?"}
+{"id": "Q053", "question": "How many order lines between January and September 2025 carried a negotiated discount above the tier limit without approval?"}
+{"id": "Q054", "question": "How many order lines between January and September 2025 had an approved negotiated discount above the tier limit?"}
+{"id": "Q055", "question": "Which active products had zero stock on hand at the end of January 2025?"}
+{"id": "Q056", "question": "Which active products had zero stock on hand at the end of February 2025?"}
+{"id": "Q057", "question": "Which active products had zero stock on hand at the end of March 2025?"}
+{"id": "Q058", "question": "Which active products had zero stock on hand at the end of April 2025?"}
+{"id": "Q059", "question": "Which active products had zero stock on hand at the end of May 2025?"}
+{"id": "Q060", "question": "Which active products had zero stock on hand at the end of June 2025?"}
+{"id": "Q061", "question": "Which active products had zero stock on hand at the end of July 2025?"}
+{"id": "Q062", "question": "Which active products had zero stock on hand at the end of August 2025?"}
+{"id": "Q063", "question": "Which active products had zero stock on hand at the end of September 2025?"}
+{"id": "Q064", "question": "Which invoices dated in Q1 2025 (January to March) bill more units than were shipped?"}
+{"id": "Q065", "question": "Which invoices dated in Q2 2025 (April to June) bill more units than were shipped?"}
+{"id": "Q066", "question": "Which invoices dated in Q3 2025 (July to September) bill more units than were shipped?"}
+{"id": "Q067", "question": "How many invoice lines between January and September 2025 bill more units than were shipped?"}
+{"id": "Q068", "question": "Which customer generated the most gross margin dollars on Kitchen products in the first half of 2025 (January to June)?"}
+{"id": "Q069", "question": "Which customer generated the most gross margin dollars on Kitchen products in Q3 2025 (July to September)?"}
+{"id": "Q070", "question": "Which customer generated the most gross margin dollars on Outdoor products in the first half of 2025 (January to June)?"}
+{"id": "Q071", "question": "Which customer generated the most gross margin dollars on Outdoor products in Q3 2025 (July to September)?"}
+{"id": "Q072", "question": "Which customer generated the most gross margin dollars on Bedding products in the first half of 2025 (January to June)?"}
+{"id": "Q073", "question": "Which customer generated the most gross margin dollars on Bedding products in Q3 2025 (July to September)?"}
+{"id": "Q074", "question": "Which customer generated the most gross margin dollars on Lighting products in the first half of 2025 (January to June)?"}
+{"id": "Q075", "question": "Which customer generated the most gross margin dollars on Lighting products in Q3 2025 (July to September)?"}
+{"id": "Q076", "question": "Which customer generated the most gross margin dollars on Storage products in the first half of 2025 (January to June)?"}
+{"id": "Q077", "question": "Which customer generated the most gross margin dollars on Storage products in Q3 2025 (July to September)?"}
+{"id": "Q078", "question": "Which customer generated the most gross margin dollars on Bath products in the first half of 2025 (January to June)?"}
+{"id": "Q079", "question": "Which customer generated the most gross margin dollars on Bath products in Q3 2025 (July to September)?"}
+{"id": "Q080", "question": "What was the realised discount off list price, weighted by value, for Enterprise customers on orders booked in Q1 2025 (January to March)?"}
+{"id": "Q081", "question": "What was the realised discount off list price, weighted by value, for Enterprise customers on orders booked in Q2 2025 (April to June)?"}
+{"id": "Q082", "question": "What was the realised discount off list price, weighted by value, for Enterprise customers on orders booked in Q3 2025 (July to September)?"}
+{"id": "Q083", "question": "What was the realised discount off list price, weighted by value, for Mid-market customers on orders booked in Q1 2025 (January to March)?"}
+{"id": "Q084", "question": "What was the realised discount off list price, weighted by value, for Mid-market customers on orders booked in Q2 2025 (April to June)?"}
+{"id": "Q085", "question": "What was the realised discount off list price, weighted by value, for Mid-market customers on orders booked in Q3 2025 (July to September)?"}
+{"id": "Q086", "question": "What was the realised discount off list price, weighted by value, for SMB customers on orders booked in Q1 2025 (January to March)?"}
+{"id": "Q087", "question": "What was the realised discount off list price, weighted by value, for SMB customers on orders booked in Q2 2025 (April to June)?"}
+{"id": "Q088", "question": "What was the realised discount off list price, weighted by value, for SMB customers on orders booked in Q3 2025 (July to September)?"}
+{"id": "Q089", "question": "What was the gross margin percentage on invoiced Kitchen sales in Q1 2025 (January to March)?"}
+{"id": "Q090", "question": "What was the gross margin percentage on invoiced Kitchen sales in Q2 2025 (April to June)?"}
+{"id": "Q091", "question": "What was the gross margin percentage on invoiced Kitchen sales in Q3 2025 (July to September)?"}
+{"id": "Q092", "question": "What was the gross margin percentage on invoiced Outdoor sales in Q1 2025 (January to March)?"}
+{"id": "Q093", "question": "What was the gross margin percentage on invoiced Outdoor sales in Q2 2025 (April to June)?"}
+{"id": "Q094", "question": "What was the gross margin percentage on invoiced Outdoor sales in Q3 2025 (July to September)?"}
+{"id": "Q095", "question": "What was the gross margin percentage on invoiced Bedding sales in Q1 2025 (January to March)?"}
+{"id": "Q096", "question": "What was the gross margin percentage on invoiced Bedding sales in Q2 2025 (April to June)?"}
+{"id": "Q097", "question": "What was the gross margin percentage on invoiced Bedding sales in Q3 2025 (July to September)?"}
+{"id": "Q098", "question": "What was the gross margin percentage on invoiced Lighting sales in Q1 2025 (January to March)?"}
+{"id": "Q099", "question": "What was the gross margin percentage on invoiced Lighting sales in Q2 2025 (April to June)?"}
+{"id": "Q100", "question": "What was the gross margin percentage on invoiced Lighting sales in Q3 2025 (July to September)?"}
+{"id": "Q101", "question": "What was the gross margin percentage on invoiced Storage sales in Q1 2025 (January to March)?"}
+{"id": "Q102", "question": "What was the gross margin percentage on invoiced Storage sales in Q2 2025 (April to June)?"}
+{"id": "Q103", "question": "What was the gross margin percentage on invoiced Storage sales in Q3 2025 (July to September)?"}
+{"id": "Q104", "question": "What was the gross margin percentage on invoiced Bath sales in Q1 2025 (January to March)?"}
+{"id": "Q105", "question": "What was the gross margin percentage on invoiced Bath sales in Q2 2025 (April to June)?"}
+{"id": "Q106", "question": "What was the gross margin percentage on invoiced Bath sales in Q3 2025 (July to September)?"}
+{"id": "Q107", "question": "On average, how many days did Lighting order lines booked in February 2025 take from booking to final shipment?"}
+{"id": "Q108", "question": "On average, how many days did Storage order lines booked in February 2025 take from booking to final shipment?"}
+{"id": "Q109", "question": "On average, how many days did Outdoor order lines booked in April 2025 take from booking to final shipment?"}
+{"id": "Q110", "question": "On average, how many days did Lighting order lines booked in July 2025 take from booking to final shipment?"}
+{"id": "Q111", "question": "On average, how many days did Outdoor order lines booked in June 2025 take from booking to final shipment?"}
+{"id": "Q112", "question": "On average, how many days did Storage order lines booked in May 2025 take from booking to final shipment?"}
+{"id": "Q113", "question": "On average, how many days did Bedding order lines booked in January 2025 take from booking to final shipment?"}
+{"id": "Q114", "question": "On average, how many days did Lighting order lines booked in May 2025 take from booking to final shipment?"}
+{"id": "Q115", "question": "On average, how many days did Kitchen order lines booked in January 2025 take from booking to final shipment?"}
+{"id": "Q116", "question": "On average, how many days did Storage order lines booked in July 2025 take from booking to final shipment?"}
+{"id": "Q117", "question": "Which product had the highest invoiced revenue in Q1 2025 (January to March)? Give the SKU."}
+{"id": "Q118", "question": "Which product had the highest invoiced revenue in Q2 2025 (April to June)? Give the SKU."}
+{"id": "Q119", "question": "Which product had the highest invoiced revenue in Q3 2025 (July to September)? Give the SKU."}
+{"id": "Q120", "question": "What was total invoiced revenue from January to September 2025?"}
+{"id": "Q121", "question": "Why did gross margin on Kitchen products fall in Q3 2025?"}
+{"id": "Q122", "question": "Kitchen gross margin went from about 43% in Q2 to about 34% in Q3 2025. What caused the drop?"}
+{"id": "Q123", "question": "By how many percentage points did Kitchen gross margin change between Q2 and Q3 2025, and why?"}
+{"id": "Q124", "question": "Did anything change in our Kitchen supply costs in mid-2025?"}
+{"id": "Q125", "question": "Which supplier change hurt Kitchen profitability in the second half of 2025?"}
+{"id": "Q126", "question": "Why was Outdoor gross margin so low in Q3 2025?"}
+{"id": "Q127", "question": "Outdoor margin fell from about 42% in Q2 to about 29% in Q3 2025. Was this expected?"}
+{"id": "Q128", "question": "What was the business reason behind the Summer Clearance campaign?"}
+{"id": "Q129", "question": "Why did Outdoor unit volumes jump in late July and August 2025?"}
+{"id": "Q130", "question": "Who owned the decision to discount Outdoor in summer 2025, and did leadership accept the margin impact?"}
+{"id": "Q131", "question": "Why did Outdoor and Storage orders take so long to ship in September 2025?"}
+{"id": "Q132", "question": "Outdoor order lines booked in September 2025 took about 27 days to ship on average. What happened?"}
+{"id": "Q133", "question": "Why were so many Outdoor products out of stock at the end of September 2025?"}
+{"id": "Q134", "question": "When was the September 2025 inbound delay expected to be resolved?"}
+{"id": "Q135", "question": "Which categories were affected by the late-summer 2025 supply disruption, and what caused it?"}
+{"id": "Q136", "question": "Why did Harbor Hotels Group receive Bedding discounts above the Enterprise limit in Q2 2025?"}
+{"id": "Q137", "question": "Who approved the 22% Bedding discount for Harbor Hotels Group, and on what condition?"}
+{"id": "Q138", "question": "Is Harbor Hotels Group's 22% discount on Bedding a policy breach?"}
+{"id": "Q139", "question": "Does the Harbor Hotels discount exception apply to their Lighting or Kitchen orders?"}
+{"id": "Q140", "question": "When does the Harbor Hotels Group Bedding exception end?"}
+{"id": "Q141", "question": "Why did Lighting list prices change in April 2025?"}
+{"id": "Q142", "question": "Why was Lighting gross margin higher from Q2 2025 than in Q1?"}
+{"id": "Q143", "question": "Why was the Halogen Desk Lamp (LGT-004) discontinued?"}
+{"id": "Q144", "question": "Why was the Fitted Sheet (BED-012) discontinued?"}
+{"id": "Q145", "question": "Why are discontinued products being sold at 30% off?"}
+{"id": "Q146", "question": "Why did Northgate Offices stop ordering after May 2025?"}
+{"id": "Q147", "question": "Was Northgate Offices lost because of delivery or pricing problems?"}
+{"id": "Q148", "question": "When should we approach Northgate Offices again?"}
+{"id": "Q149", "question": "Which customer became inactive in mid-2025, and why?"}
+{"id": "Q150", "question": "Why did Bath revenue rise in March 2025?"}
+{"id": "Q151", "question": "What did Marketing recommend after the Spring Refresh campaign?"}
+{"id": "Q152", "question": "Which customers drove the March 2025 Bath volume, according to Marketing?"}
+{"id": "Q153", "question": "Why do some invoices between January and September 2025 bill more units than were shipped?"}
+{"id": "Q154", "question": "What is being done about invoice lines that bill more than was shipped?"}
+{"id": "Q155", "question": "Are the invoice quantity mismatches found in the Q3 2025 close fraud?"}
+{"id": "Q156", "question": "What was Harbor Hotels Group's customer satisfaction score in Q2 2025?"}
+{"id": "Q157", "question": "Which warehouse employee packed order SO-00123?"}
+{"id": "Q158", "question": "What was the marketing budget for the Summer Clearance campaign?"}
+{"id": "Q159", "question": "How many website visitors did the Spring Refresh campaign bring in?"}
+{"id": "Q160", "question": "Which competitor did Northgate Offices move its business to?"}
+{"id": "Q161", "question": "How much did we pay in demurrage for the containers held at port in August and September 2025?"}
+{"id": "Q162", "question": "What was the return rate for the Fitted Sheet (BED-012) before it was discontinued?"}
+{"id": "Q163", "question": "What did Ferro & Co charge us for cookware in 2023?"}
+{"id": "Q164", "question": "What was warehouse headcount in Q3 2025?"}
+{"id": "Q165", "question": "What credit limit does Harbor Hotels Group have with us?"}
+{"id": "Q166", "question": "How much invoiced revenue came through the marketplace channel in October 2025?"}
+{"id": "Q167", "question": "How much invoiced revenue came through the marketplace channel in November 2025?"}
+{"id": "Q168", "question": "How much invoiced revenue came through the marketplace channel in December 2025?"}
+{"id": "Q169", "question": "What was marketplace revenue net of marketplace fees in October 2025?"}
+{"id": "Q170", "question": "What was marketplace revenue net of marketplace fees in November 2025?"}
+{"id": "Q171", "question": "What was marketplace revenue net of marketplace fees in December 2025?"}
+{"id": "Q172", "question": "How many Kestrel Care subscriptions were active at the end of October 2025?"}
+{"id": "Q173", "question": "What was monthly recurring revenue from Kestrel Care subscriptions at the end of October 2025?"}
+{"id": "Q174", "question": "How many Kestrel Care subscriptions were active at the end of November 2025?"}
+{"id": "Q175", "question": "What was monthly recurring revenue from Kestrel Care subscriptions at the end of November 2025?"}
+{"id": "Q176", "question": "How many Kestrel Care subscriptions were active at the end of December 2025?"}
+{"id": "Q177", "question": "What was monthly recurring revenue from Kestrel Care subscriptions at the end of December 2025?"}
+{"id": "Q178", "question": "How much was billed for Kestrel Care subscriptions in Q4 2025?"}
+{"id": "Q179", "question": "How many Kestrel Care subscriptions were cancelled in Q4 2025?"}
+{"id": "Q180", "question": "Which customers had an active Care Premium subscription on 31 December 2025?"}
+{"id": "Q181", "question": "How many different customers had a Kestrel Care subscription at any point in Q4 2025?"}
+{"id": "Q182", "question": "How many bundle units were invoiced in October 2025?"}
+{"id": "Q183", "question": "How many bundle units were invoiced in November 2025?"}
+{"id": "Q184", "question": "How many bundle units were invoiced in December 2025?"}
+{"id": "Q185", "question": "Which product was consumed in the largest quantity as a bundle component in Q4 2025? Give the SKU."}
+{"id": "Q186", "question": "What was the gross margin percentage on bundles in Q4 2025, using the cost of their components?"}
+{"id": "Q187", "question": "Which bundle had the highest invoiced revenue in Q4 2025? Give the SKU."}
+{"id": "Q188", "question": "What share of Q4 2025 invoiced product revenue came through the marketplace channel?"}
+{"id": "Q189", "question": "What was total Q4 2025 revenue, including both product invoices and subscription charges?"}
+{"id": "Q190", "question": "How much Q4 2025 invoiced revenue came through the direct channel?"}
+{"id": "Q191", "question": "How many marketplace orders were booked in Q4 2025?"}
+{"id": "Q192", "question": "What was the average invoiced value of a marketplace order in Q4 2025?"}
+{"id": "Q193", "question": "Why did the direct channel's share of revenue fall in Q4 2025?"}
+{"id": "Q194", "question": "What new revenue streams started in Q4 2025?"}
+{"id": "Q195", "question": "What does the marketplace charge us per sale, and who buys through it?"}

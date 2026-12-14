@@ -1,0 +1,4 @@
+tier,max_negotiated_discount_pct,note
+Enterprise,20.0,Promotion discounts are exempt; negotiated discount above the band needs an approval record.
+Mid-market,12.0,Promotion discounts are exempt; negotiated discount above the band needs an approval record.
+SMB,5.0,Promotion discounts are exempt; negotiated discount above the band needs an approval record.

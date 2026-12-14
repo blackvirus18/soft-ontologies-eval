@@ -1,0 +1,23 @@
+subscription_id,customer_id,plan,monthly_fee,start_date,end_date,status
+SUB-001,C042,Care Basic,49.0,2025-10-02,,active
+SUB-002,C054,Care Premium,149.0,2025-10-05,,active
+SUB-003,C017,Care Basic,49.0,2025-12-11,,active
+SUB-004,C015,Care Basic,49.0,2025-11-18,,active
+SUB-005,C007,Care Premium,149.0,2025-10-10,,active
+SUB-006,C010,Care Premium,149.0,2025-10-27,,active
+SUB-007,C029,Care Premium,149.0,2025-11-18,,active
+SUB-008,C022,Care Basic,49.0,2025-10-31,,active
+SUB-009,C055,Care Basic,49.0,2025-10-27,,active
+SUB-010,C043,Care Basic,49.0,2025-12-13,,active
+SUB-011,C034,Care Basic,49.0,2025-11-09,,active
+SUB-012,C056,Care Basic,49.0,2025-12-12,,active
+SUB-013,C001,Care Premium,149.0,2025-11-08,,active
+SUB-014,C004,Care Premium,149.0,2025-12-07,,active
+SUB-015,C030,Care Basic,49.0,2025-11-29,,active
+SUB-016,C020,Care Basic,49.0,2025-10-12,,active
+SUB-017,C041,Care Basic,49.0,2025-10-08,,active
+SUB-018,C036,Care Basic,49.0,2025-10-22,2025-11-27,cancelled
+SUB-019,C037,Care Basic,49.0,2025-10-27,2025-12-16,cancelled
+SUB-020,C051,Care Basic,49.0,2025-11-21,,active
+SUB-021,C032,Care Basic,49.0,2025-10-18,2025-11-18,cancelled
+SUB-022,C005,Care Premium,149.0,2025-10-09,2025-11-10,cancelled

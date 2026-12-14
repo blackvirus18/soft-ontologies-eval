@@ -1,0 +1,3 @@
+- A paying subscription on a date has started, has not ended, is not paused and is not in a free trial.
+- MRR (monthly recurring revenue) on a date = the monthly-equivalent recurring revenue from paying subscriptions on that date.
+- Subscription charges are the amounts actually billed, by charge date.

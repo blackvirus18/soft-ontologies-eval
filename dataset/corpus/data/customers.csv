@@ -1,0 +1,62 @@
+customer_id,name,tier,segment,region,channel
+C001,Harbor Hotels Group,Enterprise,Hospitality,North America,distributor
+C002,Riverstone Offices,Enterprise,Corporate,Europe,direct
+C003,Stonebridge Inns,Enterprise,Hospitality,North America,distributor
+C004,Riverstone Retail,Enterprise,Retail,Europe,direct
+C005,Riverstone Supply,Enterprise,Reseller,APAC,direct
+C006,Wildflower Resorts,Enterprise,Hospitality,Middle East,direct
+C007,Maple Living,Enterprise,Retail,North America,distributor
+C008,Lakeside Hospitality,Enterprise,Hospitality,APAC,direct
+C009,Meadowview Trading,Enterprise,Reseller,Middle East,distributor
+C010,Larkspur Facilities,Enterprise,Corporate,APAC,direct
+C011,Northgate Offices,Mid-market,Corporate,North America,distributor
+C012,Wildflower Living,Mid-market,Retail,North America,direct
+C013,Brightway Hospitality,Mid-market,Hospitality,Middle East,direct
+C014,Ironwood Workspace Co,Mid-market,Corporate,APAC,distributor
+C015,Redwood Facilities,Mid-market,Corporate,North America,direct
+C016,Meadowview Home Stores,Mid-market,Retail,Europe,direct
+C017,Ashbury Facilities,Mid-market,Corporate,Europe,direct
+C018,Riverstone Hotels Group,Mid-market,Hospitality,APAC,direct
+C019,Maple Hospitality,Mid-market,Hospitality,Europe,direct
+C020,Hawthorne Online,Mid-market,Reseller,Middle East,distributor
+C021,Riverstone Living,Mid-market,Retail,Middle East,direct
+C022,Lakeside Trading,Mid-market,Reseller,Europe,direct
+C023,Wildflower Hotels Group,Mid-market,Hospitality,North America,distributor
+C024,Kingsley Interiors,Mid-market,Retail,North America,direct
+C025,Highland Supply,Mid-market,Reseller,North America,direct
+C026,Foxglove Hospitality,Mid-market,Hospitality,APAC,distributor
+C027,Ironwood Supply,Mid-market,Reseller,North America,direct
+C028,Highland Offices,Mid-market,Corporate,North America,direct
+C029,Cedar Living,Mid-market,Retail,Europe,direct
+C030,Clearview Hospitality,Mid-market,Hospitality,Middle East,distributor
+C031,Hawthorne Workspace Co,SMB,Corporate,Europe,distributor
+C032,Summit Inns,SMB,Hospitality,North America,direct
+C033,Cedar Interiors,SMB,Retail,Europe,distributor
+C034,Maple Online,SMB,Reseller,Europe,direct
+C035,Foxglove Online,SMB,Reseller,APAC,direct
+C036,Bluewater Trading,SMB,Reseller,Europe,distributor
+C037,Stonebridge Resorts,SMB,Hospitality,Europe,distributor
+C038,Marlowe Hospitality,SMB,Hospitality,North America,direct
+C039,Foxglove Workspace Co,SMB,Corporate,Europe,direct
+C040,Maple Trading,SMB,Reseller,North America,direct
+C041,Copperfield Workspace Co,SMB,Corporate,Middle East,direct
+C042,Foxglove Hotels Group,SMB,Hospitality,North America,direct
+C043,Kingsley Offices,SMB,Corporate,Europe,distributor
+C044,Cedar Supply,SMB,Reseller,Europe,distributor
+C045,Marlowe Retail,SMB,Retail,Middle East,direct
+C046,Ashbury Resorts,SMB,Hospitality,Europe,direct
+C047,Maple Supply,SMB,Reseller,North America,distributor
+C048,Silverline Supply,SMB,Reseller,Middle East,distributor
+C049,Maple Offices,SMB,Corporate,North America,direct
+C050,Summit Retail,SMB,Retail,Europe,direct
+C051,Stonebridge Retail,SMB,Retail,North America,direct
+C052,Ashbury Workspace Co,SMB,Corporate,Europe,direct
+C053,Riverstone Workspace Co,SMB,Corporate,Middle East,distributor
+C054,Granite Workspace Co,SMB,Corporate,North America,distributor
+C055,Summit Resorts,SMB,Hospitality,APAC,distributor
+C056,Hawthorne Offices,SMB,Corporate,Europe,direct
+C057,Granite Living,SMB,Retail,North America,direct
+C058,Hawthorne Resorts,SMB,Hospitality,APAC,distributor
+C059,Sandpiper Resorts,SMB,Hospitality,APAC,distributor
+C060,Redwood Living,SMB,Retail,Europe,direct
+MKT,Marketplace buyers,,Marketplace,Global,marketplace
