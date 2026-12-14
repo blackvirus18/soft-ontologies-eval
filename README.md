@@ -1,5 +1,7 @@
 # Soft Ontologies: evaluation data and code
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25180345.svg)](https://doi.org/10.5281/zenodo.25180345)
+
 This repository holds the data, code and full results behind the whitepaper *Soft Ontologies: Ontology-Guided Retrieval for Real-World Data* (Deepesh Naini, December 2026).
 
 The evaluation asks one question: when a business keeps changing, how do AI systems built on an ontology fail? It compares three retrieval systems on a synthetic company:
@@ -79,4 +81,6 @@ Code is released under the MIT licence (`LICENSE`). Data and results are release
 
 ## Citation
 
-See `CITATION.cff`.
+Naini, D. *Soft Ontologies: evaluation data and code.* Zenodo, 2026. https://doi.org/10.5281/zenodo.25180345
+
+Machine-readable metadata is in `CITATION.cff`.

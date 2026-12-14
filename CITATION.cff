@@ -5,6 +5,7 @@ authors:
   - family-names: Naini
     given-names: Deepesh
 version: 1.0.0
+doi: 10.5281/zenodo.25180345
 date-released: 2026-12-14
 license: MIT
 repository-code: "https://github.com/blackvirus18/soft-ontologies-eval"
