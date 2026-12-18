@@ -40,7 +40,7 @@ An independent OpenAI judge (gpt-5.6-terra) regraded every run. It agreed with t
 | --- | --- |
 | `dataset/` | Experiment 1: Kestrel Home Goods, a fictional distributor. 18 tables, 36 documents, ontology v1, and 195 questions with gold answers. See `dataset/README.md`. |
 | `dataset_q4/` | Experiment 2: subscriptions launched under ontology v2, followed by six product variants. 32 questions. See `dataset_q4/README.md`. |
-| `harness/` | The three systems, the runner, the grader (Gemini, Anthropic or OpenAI judge), and scripts to aggregate runs and compare judges |
+| `harness/` | The three systems and three ablation systems (O, U, R), the runner, the grader (Gemini, Anthropic or OpenAI judge), and scripts to aggregate runs and compare judges |
 | `results*/` | Every answer (`predictions_*.jsonl`) and every grade (`graded_*.jsonl`, plus `graded_*_openai.jsonl` from the second judge), for all six runs |
 | `results_summary_*.md` | Means and ranges across runs, for each experiment and each judge |
 
@@ -67,6 +67,27 @@ python3 -m harness.aggregate --runs results,results_run2,results_run3 --out summ
 ```
 
 For an offline test with no key and no cost, prefix any command with `KESTREL_LLM=mock`. One full run of both experiments on Gemini 3.8 Flash cost about $17 in December 2026.
+
+## Ablations: what each part of the soft system adds
+
+To see where the soft system's advantage comes from, it was rebuilt one piece at a time. Each step adds one part:
+
+- **O, open retrieval:** SQL over every table plus document search, with no ontology at all.
+- **U, dual union:** adds the ontology as a hint, and flags data the ontology does not describe.
+- **R, dual ranked:** adds ontology-based ranking of documents.
+- **C, soft:** adds the judge.
+
+Means of three runs (Gemini 3.8 Flash):
+
+| | Plain RAG | Open | Union | Ranked | Soft | Strict |
+| --- | --- | --- | --- | --- | --- | --- |
+| Exp 1: in-schema accuracy | 0% | 97.5% | 98.6% | 98.6% | 98.6% | 98.9% |
+| Exp 1: out-of-schema explanations | 73.3% | 76.2% | 81.0% | 90.5% | 89.5% | 34.3% |
+| Exp 1: after drift | 33.3% | 83.3% | 81.1% | 81.1% | 82.2% | 0% |
+| Exp 2: gradual-drift accuracy | 51.0% | 81.0% | 80.2% | 80.2% | 80.2% | 11.5% |
+| Exp 2: confident wrong | 18.8% | 5.3% | 10.4% | 10.4% | 10.4% | 37.5% |
+
+Most of the gain over strict grounding comes from not gating the data. The ontology's clearest contribution is on explanations; the judge added cost but no measurable gain. In experiment 2, one run of Open is graded on 31 questions because question G07 never returned. Full tables: `results_summary_ablation_exp1.md` and `results_summary_ablation_exp2.md`. To rerun: `bash run_ablation_chunk.sh exp1|exp2`, then `bash grade_ablation_chunk.sh` (both resume where they stopped).
 
 ## Limitations
 

@@ -190,6 +190,7 @@ or if the draft abstains although the evidence clearly contains the answer."""
 class SoftOntology(Base):
     name = "C_soft_ontology"
     K_SEARCH, K_DOCS, BOOST = 15, 6, 0.5
+    USE_JUDGE = True
 
     def __init__(self, root):
         super().__init__(root)
@@ -210,6 +211,9 @@ class SoftOntology(Base):
         docs = [c for c, _ in ranked[:self.K_DOCS]]
         ev = "DATABASE RESULTS:\n" + fmt_sql(results) + "\n\nDOCUMENTS:\n" + fmt_docs(docs)
         a = answer(question, ev, usage)
+        if not self.USE_JUDGE:
+            return a, {"plan": p, "queries": [q for q, _ in results], "sql_errors": sum("error" in r for _, r in results),
+                       "docs": [c.id for c in docs]}
         j = llm.parse_json(llm.complete(JUDGE_SYS, f"QUESTION: {question}\n\nEVIDENCE:\n{ev}\n\nDRAFT:\n{json.dumps(a)}",
                                         usage, "judge", max_tokens=500)) or {"supported": True}
         trace = {"plan": p, "queries": [q for q, _ in results], "sql_errors": sum("error" in r for _, r in results),
@@ -221,4 +225,38 @@ class SoftOntology(Base):
         return a, trace
 
 
-SYSTEMS = {"A": PlainRAG, "B": StrictOntology, "C": SoftOntology}
+# ------------------------------------------------------------------ ablations: each adds one piece on the way to C
+class OpenRetrieval(Base):
+    """Ablation 1: no ontology at all. SQL over every table (no ontology labels) plus plain BM25 documents."""
+    name = "O_open_retrieval"
+    K_DOCS = 6
+
+    def __init__(self, root):
+        super().__init__(root)
+        self.db = load(root, "open")
+        self.index = BM25(self.chunks)
+
+    def solve(self, question, usage):
+        results = sql_step(self.db, question, usage)
+        docs = [c for c, _ in self.index.search(question, self.K_DOCS)]
+        ev = "DATABASE RESULTS:\n" + fmt_sql(results) + "\n\nDOCUMENTS:\n" + fmt_docs(docs)
+        return answer(question, ev, usage), {"queries": [q for q, _ in results],
+                                             "sql_errors": sum("error" in r for _, r in results),
+                                             "docs": [c.id for c in docs]}
+
+
+class DualUnion(SoftOntology):
+    """Ablation 3: ontology path (planner hint, flagged schema) plus open path, simple union: no ontology boost, no judge."""
+    name = "U_dual_union"
+    BOOST = 0.0
+    USE_JUDGE = False
+
+
+class DualRanked(SoftOntology):
+    """Ablation 4: dual retrieval with ontology ranking, no judge."""
+    name = "R_dual_ranked"
+    USE_JUDGE = False
+
+
+SYSTEMS = {"A": PlainRAG, "B": StrictOntology, "C": SoftOntology,
+           "O": OpenRetrieval, "U": DualUnion, "R": DualRanked}

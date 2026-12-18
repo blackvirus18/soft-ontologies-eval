@@ -30,11 +30,14 @@ def metrics(run, system, tag=""):
 
 
 def main():
+    global SYSTEMS
     ap = argparse.ArgumentParser()
     ap.add_argument("--runs", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--tag", default="", help="aggregate a regrade, e.g. openai")
+    ap.add_argument("--systems", default=",".join(SYSTEMS), help="comma-separated system names")
     a = ap.parse_args()
+    SYSTEMS = a.systems.split(",")
     runs = a.runs.split(",")
     per = {s: [metrics(r, s, a.tag) for r in runs] for s in SYSTEMS}
     keys = [k for k in per[SYSTEMS[0]][0] if k != "n"]

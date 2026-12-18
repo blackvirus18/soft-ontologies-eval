@@ -137,6 +137,11 @@ def load(root, mode):
         _load(conn, "discount_policy", raw["discount_policy"])
         tables["discount_policy"] = "constraint C1 bands"
         notes.append(f"Only data that conforms to ontology v{onto['version']} is loaded.")
+    elif mode == "open":   # ablation: every table, no ontology labels or notes
+        tables = {}
+        for t, rows in raw.items():
+            _load(conn, t, rows)
+            tables[t] = "table"
     else:
         tables = {}
         enums = onto["enums"]
